@@ -347,6 +347,7 @@
   <project name="kernel/prebuilts/6.6/x86-64" groups="kernel" />
   <project name="kernel/prebuilts/build-tools" groups="kernel" />
   <project name="kernel/prebuilts/common-modules/trusty/6.12/arm64" groups="kernel" />
+  <project name="kernel/prebuilts/common-modules/trusty/6.18/arm64" groups="kernel" />
   <project name="kernel/prebuilts/common-modules/trusty/6.6/arm64" groups="kernel" />
   <project name="kernel/prebuilts/common-modules/virtual-device/4.19/arm64" groups="kernel" />
   <project name="kernel/prebuilts/common-modules/virtual-device/4.19/x86-64" groups="kernel" />
@@ -377,6 +378,7 @@
   <project name="platform/bootable/deprecated-ota" />
   <project name="platform/bootable/diskinstaller" />
   <project name="platform/bootable/libbootloader" />
+  <project name="platform/bootable/prebuilts" />
   <project name="platform/bootable/recovery" />
   <project name="platform/build" path="platform/build.git" />
   <project name="platform/build/bazel" />
@@ -448,6 +450,7 @@
   <project name="platform/external/antlr" />
   <project name="platform/external/apache-commons-bcel" />
   <project name="platform/external/apache-commons-compress" />
+  <project name="platform/external/apache-commons-exec" />
   <project name="platform/external/apache-commons-io" />
   <project name="platform/external/apache-commons-lang" />
   <project name="platform/external/apache-commons-math" />
@@ -571,6 +574,7 @@
   <project name="platform/external/cmockery" />
   <project name="platform/external/cn-cbor" />
   <project name="platform/external/collada" />
+  <project name="platform/external/combo-breaker" />
   <project name="platform/external/compiler-rt" />
   <project name="platform/external/connectedappssdk" />
   <project name="platform/external/conscrypt" />
@@ -645,6 +649,7 @@
   <project name="platform/external/fdlibm" />
   <project name="platform/external/fec" />
   <project name="platform/external/federated-compute" />
+  <project name="platform/external/ff-a-acs" />
   <project name="platform/external/fft2d" />
   <project name="platform/external/fhir/spec/r4" />
   <project name="platform/external/fio" />
@@ -664,11 +669,13 @@
   <project name="platform/external/genext2fs" />
   <project name="platform/external/geojson-jackson" />
   <project name="platform/external/geonames" />
+  <project name="platform/external/gf-fonts" />
   <project name="platform/external/gflags" />
   <project name="platform/external/gfxstream-protocols" />
   <project name="platform/external/ggml-org/llama.cpp" />
   <project name="platform/external/giflib" />
   <project name="platform/external/glide" />
+  <project name="platform/external/glslang" />
   <project name="platform/external/gmmlib" />
   <project name="platform/external/gmock" />
   <project name="platform/external/go-cmp" />
@@ -733,7 +740,9 @@
   <project name="platform/external/icu4c" />
   <project name="platform/external/igt-gpu-tools" />
   <project name="platform/external/image_io" />
+  <project name="platform/external/impress-prebuilts" />
   <project name="platform/external/ims" />
+  <project name="platform/external/intel-linux-microcode-data-files" />
   <project name="platform/external/intel-media-driver" />
   <project name="platform/external/intel-pmt-metadata" />
   <project name="platform/external/intellij-plugins" />
@@ -990,6 +999,7 @@
   <project name="platform/external/open-dice" />
   <project name="platform/external/open-vcdiff" />
   <project name="platform/external/opencensus-java" />
+  <project name="platform/external/opencl-kernel-profiler" />
   <project name="platform/external/opencl/llvm-project" />
   <project name="platform/external/opencore" />
   <project name="platform/external/opencv" />
@@ -998,6 +1008,8 @@
   <project name="platform/external/openscreen" />
   <project name="platform/external/openssh" />
   <project name="platform/external/openssl" />
+  <project name="platform/external/opentelemetry-java" />
+  <project name="platform/external/opentelemetry-semconv" />
   <project name="platform/external/openthread" />
   <project name="platform/external/openvpn" />
   <project name="platform/external/openwrt-prebuilts" />
@@ -1080,13 +1092,17 @@
   <project name="platform/external/python/mobly" />
   <project name="platform/external/python/mock" />
   <project name="platform/external/python/more-itertools" />
+  <project name="platform/external/python/mypy" />
+  <project name="platform/external/python/mypy-extensions" />
   <project name="platform/external/python/numpy" />
   <project name="platform/external/python/oauth2client" />
   <project name="platform/external/python/olefile" />
   <project name="platform/external/python/packaging" />
   <project name="platform/external/python/parse" />
   <project name="platform/external/python/parse_type" />
+  <project name="platform/external/python/pathspec" />
   <project name="platform/external/python/pexpect" />
+  <project name="platform/external/python/pillow" />
   <project name="platform/external/python/pluggy" />
   <project name="platform/external/python/ply" />
   <project name="platform/external/python/portpicker" />
@@ -1590,6 +1606,7 @@
   <project name="platform/external/sdk-platform-java" />
   <project name="platform/external/sdv/vsomeip" />
   <project name="platform/external/seccomp-tests" />
+  <project name="platform/external/selenium" />
   <project name="platform/external/selinux" />
   <project name="platform/external/sepolicy" />
   <project name="platform/external/setfilters" />
@@ -1681,7 +1698,10 @@
   <project name="platform/external/vogar" />
   <project name="platform/external/volley" />
   <project name="platform/external/vulkan-headers" />
+  <project name="platform/external/vulkan-profiles" />
+  <project name="platform/external/vulkan-shader-profiler" />
   <project name="platform/external/vulkan-tools" />
+  <project name="platform/external/vulkan-utility-libraries" />
   <project name="platform/external/vulkan-validation-layers" />
   <project name="platform/external/walt" />
   <project name="platform/external/wayland" />
@@ -2036,6 +2056,7 @@
   <project name="platform/packages/apps/Stk" />
   <project name="platform/packages/apps/StorageManager" />
   <project name="platform/packages/apps/Sync" />
+  <project name="platform/packages/apps/SystemUIAuxiliary" />
   <project name="platform/packages/apps/SystemUIGo" />
   <project name="platform/packages/apps/TV" />
   <project name="platform/packages/apps/Tag" />
@@ -2076,9 +2097,11 @@
   <project name="platform/packages/modules/DeviceLock" />
   <project name="platform/packages/modules/DnsResolver" />
   <project name="platform/packages/modules/ExtServices" />
+  <project name="platform/packages/modules/Files" />
   <project name="platform/packages/modules/GenericBootstrappingArchitecture" />
   <project name="platform/packages/modules/GeoTZ" />
   <project name="platform/packages/modules/Gki" />
+  <project name="platform/packages/modules/Graphics" />
   <project name="platform/packages/modules/HealthFitness" />
   <project name="platform/packages/modules/IPsec" />
   <project name="platform/packages/modules/ImsMedia" />
@@ -2195,6 +2218,7 @@
   <project name="platform/prebuilts/clang/darwin-x86/sdk/3.5" groups="darwin" />
   <project name="platform/prebuilts/clang/darwin-x86/x86/3.3" groups="darwin" />
   <project name="platform/prebuilts/clang/host/darwin-x86" groups="darwin" />
+  <project name="platform/prebuilts/clang/host/linux-arm64" />
   <project name="platform/prebuilts/clang/host/linux-x86" />
   <project name="platform/prebuilts/clang/host/windows-x86" groups="windows" />
   <project name="platform/prebuilts/clang/host/windows-x86_32" groups="windows" />
@@ -2290,6 +2314,7 @@
   <project name="platform/prebuilts/gdb/darwin-x86" groups="darwin" />
   <project name="platform/prebuilts/gdb/linux-x86" />
   <project name="platform/prebuilts/go/darwin-x86" groups="darwin" />
+  <project name="platform/prebuilts/go/linux-arm64" />
   <project name="platform/prebuilts/go/linux-x86" />
   <project name="platform/prebuilts/go/windows-x86" groups="windows" />
   <project name="platform/prebuilts/google-breakpad/darwin-x86" groups="darwin" />
@@ -2316,6 +2341,7 @@
   <project name="platform/prebuilts/maven_repo/android" />
   <project name="platform/prebuilts/maven_repo/bumptech" />
   <project name="platform/prebuilts/maven_repo/google-play-service-client-libraries-3p" />
+  <project name="platform/prebuilts/metalava" />
   <project name="platform/prebuilts/misc" />
   <project name="platform/prebuilts/module_sdk/AdServices" />
   <project name="platform/prebuilts/module_sdk/AppSearch" />
@@ -2324,6 +2350,8 @@
   <project name="platform/prebuilts/module_sdk/Connectivity" />
   <project name="platform/prebuilts/module_sdk/CrashRecovery" />
   <project name="platform/prebuilts/module_sdk/DeviceLock" />
+  <project name="platform/prebuilts/module_sdk/Files" />
+  <project name="platform/prebuilts/module_sdk/Graphics" />
   <project name="platform/prebuilts/module_sdk/HealthFitness" />
   <project name="platform/prebuilts/module_sdk/IPsec" />
   <project name="platform/prebuilts/module_sdk/Media" />
@@ -2363,6 +2391,7 @@
   <project name="platform/prebuilts/runtime" />
   <project name="platform/prebuilts/rust" />
   <project name="platform/prebuilts/rust-toolchain/darwin" groups="darwin" />
+  <project name="platform/prebuilts/rust-toolchain/linux-arm64" />
   <project name="platform/prebuilts/rust-toolchain/linux-musl-x86" />
   <project name="platform/prebuilts/rust-toolchain/linux-x86" />
   <project name="platform/prebuilts/sdk" />
@@ -2555,6 +2584,7 @@
   <project name="platform/tools/gradle" />
   <project name="platform/tools/gradle-recipes" />
   <project name="platform/tools/idea" />
+  <project name="platform/tools/libpts" />
   <project name="platform/tools/lint_checks" />
   <project name="platform/tools/loganalysis" />
   <project name="platform/tools/mainline" />
