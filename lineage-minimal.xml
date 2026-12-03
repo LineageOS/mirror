@@ -209,6 +209,7 @@
   <project name="LineageOS/android_external_libnl-headers" />
   <project name="LineageOS/android_external_libogg" />
   <project name="LineageOS/android_external_libopenapv" />
+  <project name="LineageOS/android_external_libopus" />
   <project name="LineageOS/android_external_libpcap" />
   <project name="LineageOS/android_external_libphonenumber" />
   <project name="LineageOS/android_external_libphonenumbergoogle" />
