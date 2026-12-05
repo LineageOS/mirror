@@ -2272,6 +2272,7 @@
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8732bu" />
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8733bu" />
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8821cu" />
+  <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8822bs" />
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8822cs" />
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8822cu" />
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8822es" />
