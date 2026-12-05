@@ -798,6 +798,7 @@
   <project name="platform/external/jxmpp" />
   <project name="platform/external/kernel-headers" />
   <project name="platform/external/keyattestation" />
+  <project name="platform/external/kkkev/jj-idea" />
   <project name="platform/external/kmod" />
   <project name="platform/external/kotlin-compose-compiler" />
   <project name="platform/external/kotlin.metadata" />
@@ -2585,6 +2586,7 @@
   <project name="platform/tools/gradle-recipes" />
   <project name="platform/tools/idea" />
   <project name="platform/tools/libpts" />
+  <project name="platform/tools/lightbuild" />
   <project name="platform/tools/lint_checks" />
   <project name="platform/tools/loganalysis" />
   <project name="platform/tools/mainline" />
