@@ -572,6 +572,7 @@
   <project name="LineageOS/android_packages_modules_CrashRecovery" />
   <project name="LineageOS/android_packages_modules_DnsResolver" />
   <project name="LineageOS/android_packages_modules_ImsMedia" />
+  <project name="LineageOS/android_packages_modules_ImsStack" />
   <project name="LineageOS/android_packages_modules_IntentResolver" />
   <project name="LineageOS/android_packages_modules_Media" />
   <project name="LineageOS/android_packages_modules_NetworkStack" />
