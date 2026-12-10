@@ -563,6 +563,7 @@
   <project name="LineageOS/android_device_malata_smb_b9701" />
   <project name="LineageOS/android_device_mediatek_sepolicy" />
   <project name="LineageOS/android_device_mediatek_sepolicy_vndr" />
+  <project name="LineageOS/android_device_meizu_m2468" />
   <project name="LineageOS/android_device_moto_common" />
   <project name="LineageOS/android_device_moto_everest" />
   <project name="LineageOS/android_device_moto_shamu" />
@@ -2065,6 +2066,7 @@
   <project name="LineageOS/android_hardware_marvell_bt" />
   <project name="LineageOS/android_hardware_marvell_wlan" />
   <project name="LineageOS/android_hardware_mediatek" />
+  <project name="LineageOS/android_hardware_meizu" />
   <project name="LineageOS/android_hardware_motorola" />
   <project name="LineageOS/android_hardware_msm7k" />
   <project name="LineageOS/android_hardware_nintendo_arm-trusted-firmware" />
@@ -2432,6 +2434,9 @@
   <project name="LineageOS/android_kernel_lge_v909" />
   <project name="LineageOS/android_kernel_mainline_configs" />
   <project name="LineageOS/android_kernel_mediatek_sprout" />
+  <project name="LineageOS/android_kernel_meizu_sm8550" />
+  <project name="LineageOS/android_kernel_meizu_sm8550-devicetrees" />
+  <project name="LineageOS/android_kernel_meizu_sm8550-modules" />
   <project name="LineageOS/android_kernel_moto_shamu" />
   <project name="LineageOS/android_kernel_motorola_apq8084" />
   <project name="LineageOS/android_kernel_motorola_exynos9610" />
