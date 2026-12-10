@@ -1389,6 +1389,7 @@
   <project name="LineageOS/android_device_xiaomi_apollon" />
   <project name="LineageOS/android_device_xiaomi_aries" />
   <project name="LineageOS/android_device_xiaomi_armani" />
+  <project name="LineageOS/android_device_xiaomi_aurore" />
   <project name="LineageOS/android_device_xiaomi_begonia" />
   <project name="LineageOS/android_device_xiaomi_begoniain" />
   <project name="LineageOS/android_device_xiaomi_beryllium" />
@@ -1484,6 +1485,7 @@
   <project name="LineageOS/android_device_xiaomi_sm8350-common" />
   <project name="LineageOS/android_device_xiaomi_sm8450-common" />
   <project name="LineageOS/android_device_xiaomi_sm8550-common" />
+  <project name="LineageOS/android_device_xiaomi_sm8650-common" />
   <project name="LineageOS/android_device_xiaomi_socrates" />
   <project name="LineageOS/android_device_xiaomi_surya" />
   <project name="LineageOS/android_device_xiaomi_sweet" />
@@ -2803,6 +2805,9 @@
   <project name="LineageOS/android_kernel_xiaomi_sm8635" />
   <project name="LineageOS/android_kernel_xiaomi_sm8635-devicetrees" />
   <project name="LineageOS/android_kernel_xiaomi_sm8635-modules" />
+  <project name="LineageOS/android_kernel_xiaomi_sm8650" />
+  <project name="LineageOS/android_kernel_xiaomi_sm8650-devicetrees" />
+  <project name="LineageOS/android_kernel_xiaomi_sm8650-modules" />
   <project name="LineageOS/android_kernel_xiaomi_surya" />
   <project name="LineageOS/android_kernel_xiaomi_vayu" />
   <project name="LineageOS/android_kernel_xiaomi_violet" />
