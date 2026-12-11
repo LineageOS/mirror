@@ -160,6 +160,7 @@
   <project name="LineageOS/android_device_bq_vegetalte" />
   <project name="LineageOS/android_device_bq_zangya" />
   <project name="LineageOS/android_device_bq_zangyapro" />
+  <project name="LineageOS/android_device_brax_kyurem" />
   <project name="LineageOS/android_device_common" />
   <project name="LineageOS/android_device_commtiva_z71" />
   <project name="LineageOS/android_device_cyanogen_full" />
@@ -2330,6 +2331,8 @@
   <project name="LineageOS/android_kernel_bq_msm8953" />
   <project name="LineageOS/android_kernel_bq_msm8976" />
   <project name="LineageOS/android_kernel_bq_sdm660" />
+  <project name="LineageOS/android_kernel_brax_mt6835" />
+  <project name="LineageOS/android_kernel_brax_mt6835-modules" />
   <project name="LineageOS/android_kernel_build_bazel_mgk_rules" />
   <project name="LineageOS/android_kernel_configs" />
   <project name="LineageOS/android_kernel_cyanogen_msm8916" />
