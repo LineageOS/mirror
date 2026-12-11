@@ -676,6 +676,7 @@
   <project name="LineageOS/android_device_motorola_qcom-common" />
   <project name="LineageOS/android_device_motorola_quark" />
   <project name="LineageOS/android_device_motorola_racer" />
+  <project name="LineageOS/android_device_motorola_rav" />
   <project name="LineageOS/android_device_motorola_rhannah" />
   <project name="LineageOS/android_device_motorola_rhode" />
   <project name="LineageOS/android_device_motorola_rhodep" />
@@ -686,6 +687,7 @@
   <project name="LineageOS/android_device_motorola_sdm660-common" />
   <project name="LineageOS/android_device_motorola_shadow" />
   <project name="LineageOS/android_device_motorola_sholes" />
+  <project name="LineageOS/android_device_motorola_sm6125-common" />
   <project name="LineageOS/android_device_motorola_sm6150-common" />
   <project name="LineageOS/android_device_motorola_sm6225-common" />
   <project name="LineageOS/android_device_motorola_sm6375-common" />
@@ -738,7 +740,6 @@
   <project name="LineageOS/android_device_nothing_Pong" />
   <project name="LineageOS/android_device_nothing_Spacewar" />
   <project name="LineageOS/android_device_nothing_Tetris" />
-  <project name="LineageOS/android_device_nothing_Tetris-kernel" />
   <project name="LineageOS/android_device_nubia_TP1803" />
   <project name="LineageOS/android_device_nubia_msm8998-common" />
   <project name="LineageOS/android_device_nubia_nx512j" />
@@ -2476,6 +2477,7 @@
   <project name="LineageOS/android_kernel_motorola_omap4-kexec-common" />
   <project name="LineageOS/android_kernel_motorola_otus" />
   <project name="LineageOS/android_kernel_motorola_sdm632" />
+  <project name="LineageOS/android_kernel_motorola_sm6125" />
   <project name="LineageOS/android_kernel_motorola_sm6150" />
   <project name="LineageOS/android_kernel_motorola_sm6225" />
   <project name="LineageOS/android_kernel_motorola_sm6375" />
