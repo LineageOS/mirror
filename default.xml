@@ -737,6 +737,8 @@
   <project name="LineageOS/android_device_nokia_sdm660-common" />
   <project name="LineageOS/android_device_nothing_Pong" />
   <project name="LineageOS/android_device_nothing_Spacewar" />
+  <project name="LineageOS/android_device_nothing_Tetris" />
+  <project name="LineageOS/android_device_nothing_Tetris-kernel" />
   <project name="LineageOS/android_device_nubia_TP1803" />
   <project name="LineageOS/android_device_nubia_msm8998-common" />
   <project name="LineageOS/android_device_nubia_nx512j" />
@@ -1386,6 +1388,7 @@
   <project name="LineageOS/android_device_xiaomi_Mi439" />
   <project name="LineageOS/android_device_xiaomi_Mi8917" />
   <project name="LineageOS/android_device_xiaomi_Mi8937" />
+  <project name="LineageOS/android_device_xiaomi_agate" />
   <project name="LineageOS/android_device_xiaomi_alioth" />
   <project name="LineageOS/android_device_xiaomi_apollon" />
   <project name="LineageOS/android_device_xiaomi_aries" />
@@ -2497,6 +2500,9 @@
   <project name="LineageOS/android_kernel_nextbit_msm8992" />
   <project name="LineageOS/android_kernel_nokia_msm8998" />
   <project name="LineageOS/android_kernel_nokia_sdm660" />
+  <project name="LineageOS/android_kernel_nothing_mt6878" />
+  <project name="LineageOS/android_kernel_nothing_mt6878-device-modules" />
+  <project name="LineageOS/android_kernel_nothing_mt6878-modules" />
   <project name="LineageOS/android_kernel_nothing_sm7325" />
   <project name="LineageOS/android_kernel_nothing_sm8475" />
   <project name="LineageOS/android_kernel_nothing_sm8475-devicetrees" />
@@ -2781,6 +2787,7 @@
   <project name="LineageOS/android_kernel_xiaomi_msm8998" />
   <project name="LineageOS/android_kernel_xiaomi_mt6768" />
   <project name="LineageOS/android_kernel_xiaomi_mt6785" />
+  <project name="LineageOS/android_kernel_xiaomi_mt6893" />
   <project name="LineageOS/android_kernel_xiaomi_mt6895" />
   <project name="LineageOS/android_kernel_xiaomi_onclite" />
   <project name="LineageOS/android_kernel_xiaomi_rosy" />
