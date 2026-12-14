@@ -2503,7 +2503,6 @@
   <project name="LineageOS/android_kernel_nextbit_msm8992" />
   <project name="LineageOS/android_kernel_nokia_msm8998" />
   <project name="LineageOS/android_kernel_nokia_sdm660" />
-  <project name="LineageOS/android_kernel_nothing_mt6878" />
   <project name="LineageOS/android_kernel_nothing_mt6878-device-modules" />
   <project name="LineageOS/android_kernel_nothing_mt6878-modules" />
   <project name="LineageOS/android_kernel_nothing_sm7325" />
