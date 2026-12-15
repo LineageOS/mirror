@@ -1101,6 +1101,8 @@
   <project name="LineageOS/android_device_samsung_lt02ltespr" />
   <project name="LineageOS/android_device_samsung_lt03lte" />
   <project name="LineageOS/android_device_samsung_lt03wifi" />
+  <project name="LineageOS/android_device_samsung_m12" />
+  <project name="LineageOS/android_device_samsung_m12-common" />
   <project name="LineageOS/android_device_samsung_m20lte" />
   <project name="LineageOS/android_device_samsung_m21" />
   <project name="LineageOS/android_device_samsung_m31" />
