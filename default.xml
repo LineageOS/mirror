@@ -859,6 +859,7 @@
   <project name="LineageOS/android_device_oppo_find7" />
   <project name="LineageOS/android_device_oppo_find7-common" />
   <project name="LineageOS/android_device_oppo_find7s" />
+  <project name="LineageOS/android_device_oppo_findx" />
   <project name="LineageOS/android_device_oppo_msm8939-common" />
   <project name="LineageOS/android_device_oppo_msm8974-common" />
   <project name="LineageOS/android_device_oppo_n1" />
@@ -1832,6 +1833,7 @@
   <project name="LineageOS/android_external_nano" />
   <project name="LineageOS/android_external_nanohttpd" />
   <project name="LineageOS/android_external_nanopb-c" />
+  <project name="LineageOS/android_external_nanopb-c-upstream" />
   <project name="LineageOS/android_external_naver-fonts" />
   <project name="LineageOS/android_external_netcat" />
   <project name="LineageOS/android_external_netperf" />
@@ -2373,6 +2375,10 @@
   <project name="LineageOS/android_kernel_google_coral" />
   <project name="LineageOS/android_kernel_google_crosshatch" />
   <project name="LineageOS/android_kernel_google_dragon" />
+  <project name="LineageOS/android_kernel_google_gs-6.12_devices" />
+  <project name="LineageOS/android_kernel_google_gs-6.12_google-modules" />
+  <project name="LineageOS/android_kernel_google_gs-6.12_manifest" />
+  <project name="LineageOS/android_kernel_google_gs-6.12_prebuilts_gki" />
   <project name="LineageOS/android_kernel_google_gs-6.1_devices" />
   <project name="LineageOS/android_kernel_google_gs-6.1_google-modules" />
   <project name="LineageOS/android_kernel_google_gs-6.1_manifest" />
@@ -2617,6 +2623,7 @@
   <project name="LineageOS/android_kernel_oppo_msm8974" />
   <project name="LineageOS/android_kernel_oppo_n1" />
   <project name="LineageOS/android_kernel_oppo_n3" />
+  <project name="LineageOS/android_kernel_oppo_sdm845" />
   <project name="LineageOS/android_kernel_oppo_sm8250" />
   <project name="LineageOS/android_kernel_osom_ingot-build" />
   <project name="LineageOS/android_kernel_osom_sm8350" />
