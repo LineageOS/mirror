@@ -567,7 +567,10 @@
   <project name="LineageOS/android_device_malata_smb_b9701" />
   <project name="LineageOS/android_device_mediatek_sepolicy" />
   <project name="LineageOS/android_device_mediatek_sepolicy_vndr" />
+  <project name="LineageOS/android_device_meizu_m1882" />
+  <project name="LineageOS/android_device_meizu_m1892" />
   <project name="LineageOS/android_device_meizu_m2468" />
+  <project name="LineageOS/android_device_meizu_sdm845-common" />
   <project name="LineageOS/android_device_moto_common" />
   <project name="LineageOS/android_device_moto_everest" />
   <project name="LineageOS/android_device_moto_shamu" />
@@ -2458,6 +2461,7 @@
   <project name="LineageOS/android_kernel_lge_v909" />
   <project name="LineageOS/android_kernel_mainline_configs" />
   <project name="LineageOS/android_kernel_mediatek_sprout" />
+  <project name="LineageOS/android_kernel_meizu_sdm845" />
   <project name="LineageOS/android_kernel_meizu_sm8550" />
   <project name="LineageOS/android_kernel_meizu_sm8550-devicetrees" />
   <project name="LineageOS/android_kernel_meizu_sm8550-modules" />
