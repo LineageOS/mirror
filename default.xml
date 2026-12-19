@@ -567,6 +567,7 @@
   <project name="LineageOS/android_device_malata_smb_b9701" />
   <project name="LineageOS/android_device_mediatek_sepolicy" />
   <project name="LineageOS/android_device_mediatek_sepolicy_vndr" />
+  <project name="LineageOS/android_device_meizu_AR31" />
   <project name="LineageOS/android_device_meizu_m1882" />
   <project name="LineageOS/android_device_meizu_m1892" />
   <project name="LineageOS/android_device_meizu_m2468" />
