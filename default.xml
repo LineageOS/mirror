@@ -86,6 +86,8 @@
   <project name="LineageOS/android_device_amlogic_oppen" />
   <project name="LineageOS/android_device_amlogic_sepolicy" />
   <project name="LineageOS/android_device_amlogic_sm1-common" />
+  <project name="LineageOS/android_device_anbernic_RRGDDS" />
+  <project name="LineageOS/android_device_anbernic_sg6275p-common" />
   <project name="LineageOS/android_device_apple_snowcastle" />
   <project name="LineageOS/android_device_ark_msm8916-common" />
   <project name="LineageOS/android_device_ark_peach" />
@@ -2030,6 +2032,7 @@
   <project name="LineageOS/android_hardware_amlogic_u-boot_build" />
   <project name="LineageOS/android_hardware_amlogic_usbctrl" />
   <project name="LineageOS/android_hardware_amlogic_wifi" />
+  <project name="LineageOS/android_hardware_anbernic" />
   <project name="LineageOS/android_hardware_atheros_wlan" />
   <project name="LineageOS/android_hardware_ayn" />
   <project name="LineageOS/android_hardware_baylibre_audio" />
@@ -2308,6 +2311,9 @@
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8852be" />
   <project name="LineageOS/android_kernel_amlogic_realtek-drivers_8852bs" />
   <project name="LineageOS/android_kernel_amlogic_unisoc-drivers_uwe5621ds" />
+  <project name="LineageOS/android_kernel_anbernic_sg6275p" />
+  <project name="LineageOS/android_kernel_anbernic_sg6275p-devicetrees" />
+  <project name="LineageOS/android_kernel_anbernic_sg6275p-modules" />
   <project name="LineageOS/android_kernel_ark_msm8916" />
   <project name="LineageOS/android_kernel_askey_deadpool-build" />
   <project name="LineageOS/android_kernel_askey_dopinder-build" />
