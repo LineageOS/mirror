@@ -903,6 +903,8 @@
   <project name="LineageOS/android_device_realme_oscarru" />
   <project name="LineageOS/android_device_realme_piloti" />
   <project name="LineageOS/android_device_realme_pista" />
+  <project name="LineageOS/android_device_realme_senna" />
+  <project name="LineageOS/android_device_realme_senna-jr" />
   <project name="LineageOS/android_device_realme_sm6375-common" />
   <project name="LineageOS/android_device_retroidpocket_RP6" />
   <project name="LineageOS/android_device_retroidpocket_RPDuo" />
@@ -1434,6 +1436,7 @@
   <project name="LineageOS/android_device_xiaomi_haydn" />
   <project name="LineageOS/android_device_xiaomi_hydrogen" />
   <project name="LineageOS/android_device_xiaomi_ido" />
+  <project name="LineageOS/android_device_xiaomi_ishtar" />
   <project name="LineageOS/android_device_xiaomi_jasmine_sprout" />
   <project name="LineageOS/android_device_xiaomi_jason" />
   <project name="LineageOS/android_device_xiaomi_jaws" />
@@ -1761,6 +1764,7 @@
   <project name="LineageOS/android_external_libcxxabi" />
   <project name="LineageOS/android_external_libdisplay-info-upstream" />
   <project name="LineageOS/android_external_libdrm" />
+  <project name="LineageOS/android_external_libdrm-upstream" />
   <project name="LineageOS/android_external_libedit" />
   <project name="LineageOS/android_external_libevdev" />
   <project name="LineageOS/android_external_libexif" />
@@ -2609,6 +2613,7 @@
   <project name="LineageOS/android_kernel_oneplus_sm8450" />
   <project name="LineageOS/android_kernel_oneplus_sm8450-devicetrees" />
   <project name="LineageOS/android_kernel_oneplus_sm8450-modules" />
+  <project name="LineageOS/android_kernel_oneplus_sm8450-modules-oplus" />
   <project name="LineageOS/android_kernel_oneplus_sm8550" />
   <project name="LineageOS/android_kernel_oneplus_sm8550-devicetrees" />
   <project name="LineageOS/android_kernel_oneplus_sm8550-modules" />
@@ -3266,6 +3271,7 @@
   <project name="LineageOS/device_htc_marvel" />
   <project name="LineageOS/device_htc_ville" />
   <project name="LineageOS/devrel" />
+  <project name="LineageOS/devrel-ext" />
   <project name="LineageOS/docker_build" />
   <project name="LineageOS/external_android_support-prebuilt" />
   <project name="LineageOS/external_cyanogen_cmhomeapi" />
