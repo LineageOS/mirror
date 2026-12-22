@@ -86,7 +86,7 @@
   <project name="LineageOS/android_device_amlogic_oppen" />
   <project name="LineageOS/android_device_amlogic_sepolicy" />
   <project name="LineageOS/android_device_amlogic_sm1-common" />
-  <project name="LineageOS/android_device_anbernic_RRGDDS" />
+  <project name="LineageOS/android_device_anbernic_RGDDS" />
   <project name="LineageOS/android_device_anbernic_sg6275p-common" />
   <project name="LineageOS/android_device_apple_snowcastle" />
   <project name="LineageOS/android_device_ark_msm8916-common" />
