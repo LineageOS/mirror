@@ -558,6 +558,7 @@
   <project name="LineageOS/android_device_lge_zee" />
   <project name="LineageOS/android_device_lineage_atv" />
   <project name="LineageOS/android_device_lineage_car" />
+  <project name="LineageOS/android_device_lineage_handheld" />
   <project name="LineageOS/android_device_lineage_sepolicy" />
   <project name="LineageOS/android_device_mainline_common" />
   <project name="LineageOS/android_device_mainline_generic" />
