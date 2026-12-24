@@ -2008,6 +2008,7 @@
   <project name="LineageOS/android_hardware_akm" />
   <project name="LineageOS/android_hardware_alsa_sound" />
   <project name="LineageOS/android_hardware_amazon" />
+  <project name="LineageOS/android_hardware_amlogic" />
   <project name="LineageOS/android_hardware_amlogic_audio" />
   <project name="LineageOS/android_hardware_amlogic_camera" />
   <project name="LineageOS/android_hardware_amlogic_gralloc" />
