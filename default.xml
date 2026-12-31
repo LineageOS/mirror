@@ -2522,6 +2522,7 @@
   <project name="LineageOS/android_kernel_motorola_sm6475" />
   <project name="LineageOS/android_kernel_motorola_sm6475-devicetrees" />
   <project name="LineageOS/android_kernel_motorola_sm6475-modules" />
+  <project name="LineageOS/android_kernel_motorola_sm6475-targets" />
   <project name="LineageOS/android_kernel_motorola_sm7250" />
   <project name="LineageOS/android_kernel_motorola_sm7325" />
   <project name="LineageOS/android_kernel_motorola_sm7435" />
